@@ -1,4 +1,4 @@
-26/27 Barcelona x Golf Wang<p align="center">
+<p align="center">
 <img src="./img/Sabo.gif" alt="header" width="450">
 </p>
 
