@@ -33,7 +33,15 @@ Desenvolvedor Backend em formação & Estudante da Cesar School no curso de Aná
 <br/> 
 
 [<img align="left" height="64px" width="64px" alt="Porto Digital" src="https://tse4.mm.bing.net/th/id/OIP.JZY8l4WhTa7Gy9G0E6IXTAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.portodigital.org/)
+
+**CoDay: Residência Tecnológica do Porto Digital** `2026.2, 15.12` • [**Documentos OCR + IA 🤖☕**](https://github.com/wqiluc/Documentos-ocr-ia-java) \
+[**Porto Digital**](https://www.portodigital.org/) • Ciclo GROW UP 2026.2: Certificado de Aluno Destaque do Semestre 🏅🏆 \
+`Java`, `Spring Boot`, `OCR`, `Inteligência Artificial`. \
+<br/>
+
+[<img align="left" height="64px" width="64px" alt="Porto Digital" src="https://tse4.mm.bing.net/th/id/OIP.JZY8l4WhTa7Gy9G0E6IXTAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.portodigital.org/)
 [<img align="left" height="64px" width="64px" alt="Cesar School" src="https://tse2.mm.bing.net/th/id/OIP.dpWOXcBxMjKUIZAIeVsydQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.cesar.school/)
+
 
 **Monitor de Projetos** • 
 Monitor de Projetos pela **Cesar School + Porto Digital** `2026.1` \
@@ -402,7 +410,7 @@ Hackathon da **Prefeitura do Recife / Uninassau** • Trilha Segurança \
 <p align="center" style="font-size:1.2em;">
   <strong>1️⃣1️⃣ 🩸🚑 Rota Vital — Gestão e Distribuição de Hemocomponentes</strong>
 </p>
-<p align="center"><strong>Em andamento . . .</strong></p>
+<p align="center"><strong>Concluído ✅</strong></p>
 <p align="center" style="font-size:1.1em;">
   <a href="https://github.com/viictorpaes/Rotavital">🔗 Ver Projeto ==> </a>
 </p>
@@ -448,6 +456,45 @@ Hackathon da **Prefeitura do Recife / Uninassau** • Trilha Segurança \
 
 <br>
 
+<p align="center" style="font-size:1.2em;">
+  <strong>1️⃣3️⃣ 📄🤖 Documentos OCR + IA — Validação Inteligente de Documentos</strong>
+</p>
+<p align="center"><strong>Concluído ✅</strong></p>
+<p align="center" style="font-size:1.1em;">
+  <a href="https://github.com/wqiluc/Documentos-ocr-ia-java">🔗 Ver Projeto ==> </a>
+</p>
+<p align="center"><b>Projeto individual do ciclo GROW UP da Residência Tecnológica do Porto Digital (2026.2), que rendeu o certificado de Aluno Destaque do semestre, entregue no CoDay (15/12/2026). Aplicação full stack que valida o comprovante de residência no cadastro de novos clientes de um banco digital: o OpenCV trata a imagem ou o PDF, o Tesseract extrai o texto (OCR), a IA transforma esse texto em dados estruturados e as regras de negócio em Java/Spring Boot decidem entre aprovado, reprovado ou análise manual, sempre informando o motivo. Conta com API REST documentada em OpenAPI, histórico de validações e interface em React.</b></p>
+
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" width="32" height="32" alt="VS Code"/> <br>
+  <img src="https://img.shields.io/badge/-Java_21-111827?style=flat-square&logo=openjdk&logoColor=orange"/>
+  <img src="https://img.shields.io/badge/-Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+  <img src="https://img.shields.io/badge/-Spring_Data_JPA-111827?style=flat-square&logo=hibernate&logoColor=BCAE79"/>
+  <img src="https://img.shields.io/badge/-Maven-111827?style=flat-square&logo=apachemaven&logoColor=C71A36"/>
+  <img src="https://img.shields.io/badge/-JUnit_5-111827?style=flat-square&logo=junit5&logoColor=25A162"/> <br>
+  <img src="https://img.shields.io/badge/-OpenCV-111827?style=flat-square&logo=opencv&logoColor=5C3EE8"/>
+  <img src="https://img.shields.io/badge/-Tesseract_OCR-111827?style=flat-square&logo=google&logoColor=4285F4"/>
+  <img src="https://img.shields.io/badge/-OpenAI_API-111827?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-Python-111827?style=flat-square&logo=python&logoColor=3776AB"/> <br>
+  <img src="https://img.shields.io/badge/-React-111827?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/-TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6"/>
+  <img src="https://img.shields.io/badge/-Vite-111827?style=flat-square&logo=vite&logoColor=646CFF"/>
+  <img src="https://img.shields.io/badge/-Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=38BDF8"/> <br>
+  <img src="https://img.shields.io/badge/-PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-H2-111827?style=flat-square"/>
+  <img src="https://img.shields.io/badge/-Flyway-111827?style=flat-square&logo=flyway&logoColor=CC0200"/>
+  <img src="https://img.shields.io/badge/-Docker-111827?style=flat-square&logo=docker&logoColor=2496ED"/>
+  <img src="https://img.shields.io/badge/-OpenAPI_3.0.3-111827?style=flat-square&logo=openapiinitiative&logoColor=6BA539"/>
+  <img src="https://img.shields.io/badge/-Postman-111827?style=flat-square&logo=postman&logoColor=FF6C37"/>
+  <img src="https://img.shields.io/badge/-Insomnia-111827?style=flat-square&logo=insomnia&logoColor=4000BF"/> <br>
+  <img src="https://img.shields.io/badge/-Git-111827?style=flat-square&logo=git&logoColor=F05032"/>
+  <img src="https://img.shields.io/badge/-GitHub-111827?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-GitHub%20Desktop-111827?style=flat-square&logo=github&logoColor=6F42C1"/>
+</p>
+<p align="center"><strong>Full Stack (Java/Spring Boot + React)</strong></p>
+
+<br>
+
 <h2 align="center">📚✅ Estudos e Certificações</h2>
 
 <p align="center" style="font-size:1.2em;"> Algoritmos / Lógica de Programação — Hasgtag Treinamentos</p>
@@ -482,6 +529,18 @@ Hackathon da **Prefeitura do Recife / Uninassau** • Trilha Segurança \
   <img src="https://img.shields.io/badge/Figma-111827?style=flat-square&logo=figma&logoColor=F24E1E"/>
   <img src="https://img.shields.io/badge/Canva-111827?style=flat-square&logo=canva&logoColor=00C4CC"/>
   <img src="https://img.shields.io/badge/Prototyping-111827?style=flat-square&logo=adobecreativecloud&logoColor=white"/>
+</p>
+
+<br>
+
+<p align="center" style="font-size:1.2em;">🏅🏆 Certificado de Aluno Destaque 2026.2 — CoDay, Porto Digital</p>
+<p align="center" style="font-size:1.1em;"><a href="https://github.com/wqiluc/Documentos-ocr-ia-java#destaque">🔗Ver Certificado </a></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/-Java-111827?style=flat-square&logo=openjdk&logoColor=orange"/>
+  <img src="https://img.shields.io/badge/-Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+  <img src="https://img.shields.io/badge/-OpenCV-111827?style=flat-square&logo=opencv&logoColor=5C3EE8"/>
+  <img src="https://img.shields.io/badge/-Tesseract_OCR-111827?style=flat-square&logo=google&logoColor=4285F4"/>
+  <img src="https://img.shields.io/badge/-OpenAI_API-111827?style=flat-square&logo=openai&logoColor=white"/>
 </p>
 
 <br>
