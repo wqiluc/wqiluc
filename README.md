@@ -1,4 +1,4 @@
-<p align="center">
+26/27 Barcelona x Golf Wang<p align="center">
 <img src="./img/Sabo.gif" alt="header" width="450">
 </p>
 
@@ -27,7 +27,7 @@ Desenvolvedor Backend em formação & Estudante da Cesar School no curso de Aná
 
 [<img align="left" height="64px" width="64px" alt="Warpnet" src="https://tse4.mm.bing.net/th/id/OIP.JZY8l4WhTa7Gy9G0E6IXTAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"/>](https://www.portodigital.org/)
 
-**Residência Tecnológica do Porto Digital** `2025.2` \
+**Residência Tecnológica do Porto Digital** `2025.2` • [**Capacita+ 📚🧩**](https://github.com/viictorpaes/Capacita-Mais) \
 [**Porto Digital**](https://www.portodigital.org/) • Residência Tecnológica 2025.2: Capacita+ no 3º Lugar no Demoday 🥉🏆 \
 `Empregabilidade`, `Tecnologia`, `Inovação`. \
 <br/> 
@@ -105,7 +105,9 @@ Hackathon da **Prefeitura do Recife / Uninassau** • Trilha Segurança \
 
 <h2 align="center">⛏️💻 Tecnologias e Stacks Principais</h2>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" height="28"/> <br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" height="28"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" height="28"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pycharm/pycharm-original.svg" height="28"/> <br>
   <img src="https://img.shields.io/badge/-Git-111827?style=flat-square&logo=git&logoColor=F05032"/>
   <img src="https://img.shields.io/badge/-GitHub-111827?style=flat-square&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/-GitLab-111827?style=flat-square&logo=gitlab&logoColor=FC6D26"/>
