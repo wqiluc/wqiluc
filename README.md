@@ -1,8 +1,8 @@
 <p align="center">
-<img src="./img/Sabo.gif" alt="header" width="450">
+<img src="./img/Kirito.gif" alt="header" width="450">
 </p>
 
-<h1 align="center">👋🏻🔥 Olá, é um prazer em te conhecer. <br> 
+<h1 align="center">👋🏻 Olá, é um prazer em te conhecer. <br> 
 Me chamo <br><strong>Lucas Paguetti</strong></h1>
 
 <p align="center">
